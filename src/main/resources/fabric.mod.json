@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1, "id": "immersive_clouds", "version": "2.7.1",
+  "name": "Immersive Clouds", "description": "Drifting smoke-particle cloud banks with local block and player interaction.",
+  "environment": "client", "mixins": ["immersive_smoke.mixins.json"],
+  "depends": {"fabricloader": ">=0.19.5", "fabric-resource-loader-v1": "*", "minecraft": "26.3", "java": ">=25"}
+}
