@@ -1,8 +1,8 @@
 
 
-# Immersive Clouds
+# Immersive Clouds fabric
 
-**A more immersive sky, without losing Minecraft's identity.**
+**A more immersive sky, while still keeping in looking like minecraft.**
 
 Immersive Clouds is a Fabric mod that reimagines Minecraft's cloud system with procedurally generated, three-dimensional cloud formations designed to complement the game's original aesthetic.
 
