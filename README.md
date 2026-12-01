@@ -1,7 +1,5 @@
-:::writing{variant="standard" id="83142"}
-Procedural, volumetric Minecraft-style clouds with dynamic weather, biome-dependent colors, diverse formations, and optimized rendering. Built for Fabric.
-:::README introduction
-:::writing{variant="document" id="83143"}
+
+
 # Immersive Clouds
 
 **A more immersive sky, without losing Minecraft's identity.**
